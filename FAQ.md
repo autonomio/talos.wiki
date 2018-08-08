@@ -19,3 +19,11 @@ Talos is built 100% focused on Keras models. This allows us to provide a system 
 ### Can I use other backends or only Tensorflow?
 
 Because of the way Keras wraps several backends, including Theano and Keras, it's possible to use any backend supported by Keras. Note that there is one Tensorflow specific parameter (for clearing the tf graph) which would obviously not work.
+
+### Why is it important to have a single objective measure? 
+
+While the user is free to use any Keras metric, or custom built model, part of the effort with Talos is to create a single metric that can be used for as an objective measure for all kinds of prediction tasks. Appreciating the fact that it might not be possible to objectively compare a prediction capability for continuous and categorical tasks, a less optimal solution is where there are two objective metrics. One for continuous prediction tasks, and one for all kinds of categorical prediction tasks (single label, multi-label, and multi-class). Why is this important? More about this below.
+
+### What is the purpose of the talos.log when every experiment already has its own log? 
+
+Depending on the type of experiments, one might accumulate thousands or even millions of observations in the log. Each observation consist of the hyperparameter configuration, type of prediction challenge, type of features (not implemented yet) and the objective measure. These are stored for the purpose of allowing learning later, both through human analysis, and as a data to guide hyperparameter boundary selection and other parts of the hyperparamater optimization process. 
