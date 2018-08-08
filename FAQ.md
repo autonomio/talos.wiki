@@ -10,8 +10,6 @@ Talos is built from the first line of code with one strategic objective in mind;
 
 Replace the hyperparameter inputs (e.g. 'adam') with a reference to a dictionary (e.g. params['optimizer']) is the only notable change. See the [Iris Example Model](https://github.com/autonomio/talos/blob/dev/examples/iris.py) for a better understanding how Talos can be incorporated to your Keras workflow.
 
-### Why is it important to have a single objective metric for model evaluation? 
-
 ### Can I use other models or only Keras? 
 
 Talos is built 100% focused on Keras models. This allows us to provide a system that appreciates Keras workflow in the way of changing the way you work with your models the absolute minimum. 
