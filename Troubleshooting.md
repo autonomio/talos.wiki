@@ -9,3 +9,11 @@ This means that a dependency used by matplotlib called subprocess32 is not build
 This might happen on some older systems with python 2. Overcome by first installing an older numpy version: 
 
     pip install numpy==1.14.5
+
+## When using lr_normalizer get TypeError: 'str' object is not callable
+
+This error comes as a result of listing optimizers as string values as opposed to the actual object name in the params dictionary.
+
+## When not using lr_normalizer get ValueError: Could not interpret optimizer identifier: <class 'keras.optimizers.Adam'>
+
+This is the reverse of the above; when lr_normalizer is not used, string values for optimizers should be used in the params dictionary.
