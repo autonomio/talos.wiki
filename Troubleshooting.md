@@ -10,18 +10,26 @@ This might happen on some older systems with python 2. Overcome by first install
 
     pip install numpy==1.14.5
 
-## When using lr_normalizer get TypeError: 'str' object is not callable
+## When using lr_normalizer get `TypeError: 'str' object is not callable`
 
 This error comes as a result of listing optimizers as string values as opposed to the actual object name in the params dictionary.
 
-## When not using lr_normalizer get ValueError: Could not interpret optimizer identifier: <class 'keras.optimizers.Adam'>
+## When not using lr_normalizer get `ValueError: Could not interpret optimizer identifier: <class 'keras.optimizers.Adam'>`
 
 This is the reverse of the above; when lr_normalizer is not used, string values for optimizers should be used in the params dictionary.
 
-## When using a string value for activation and get TypeError: unsupported operand type(s) for +: 'int' and 'numpy.str_'
+## When using a string value for activation and get `TypeError: unsupported operand type(s) for +: 'int' and 'numpy.str_'`
 
 For example if the activation is 'relu' and 'elu', then this can be resolved simply by: 
 
     from keras.activations import relu, elu
 
 Then instead of using a string value in the params dictionary, use the actual object (e.g. relu).
+
+## When applying hidden layers, you get the error `KeyError: 'first_neuron'`
+
+The parameter for the first layer neuron value needs to be called 'first_neuron'
+
+## When applying hidden layers, you get `KeyError: 'hidden_layers'` or `KeyError: 'dropout'`
+
+When ever hidden_layers is applied in the model, hidden_layers and dropout parameters need to be included in the params dictionary
