@@ -17,3 +17,11 @@ This error comes as a result of listing optimizers as string values as opposed t
 ## When not using lr_normalizer get ValueError: Could not interpret optimizer identifier: <class 'keras.optimizers.Adam'>
 
 This is the reverse of the above; when lr_normalizer is not used, string values for optimizers should be used in the params dictionary.
+
+## When using a string value for activation and get TypeError: unsupported operand type(s) for +: 'int' and 'numpy.str_'
+
+For example if the activation is 'relu' and 'elu', then this can be resolved simply by: 
+
+    from keras.activations import relu, elu
+
+Then instead of using a string value in the params dictionary, use the actual object (e.g. relu).
