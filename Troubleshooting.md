@@ -28,6 +28,10 @@ Then instead of using a string value in the params dictionary, use the actual ob
 
 NOTE: this is a very common case to get it wrong and the error messages do not indicate that anything is wrong with activation. In fact the error messages will say everything else as you try to hopelessly troubleshoot this. This is an important one to remember friends!
 
+## TypeError: 'numpy.str_' object cannot be interpreted as an integer
+
+Read above. It might be that there are other varieties of this as well, but the solution is always simple. Input actual activation object names (as opposed to strings) in the param dictionary.
+
 ## When applying hidden layers, you get the error `KeyError: 'first_neuron'`
 
 The parameter for the first layer neuron value needs to be called 'first_neuron'
