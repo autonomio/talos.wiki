@@ -26,6 +26,8 @@ For example if the activation is 'relu' and 'elu', then this can be resolved sim
 
 Then instead of using a string value in the params dictionary, use the actual object (e.g. relu).
 
+NOTE: this is a very common case to get it wrong and the error messages do not indicate that anything is wrong with activation. In fact the error messages will say everything else as you try to hopelessly troubleshoot this. This is an important one to remember friends!
+
 ## When applying hidden layers, you get the error `KeyError: 'first_neuron'`
 
 The parameter for the first layer neuron value needs to be called 'first_neuron'
