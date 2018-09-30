@@ -33,3 +33,13 @@ The parameter for the first layer neuron value needs to be called 'first_neuron'
 ## When applying hidden layers, you get `KeyError: 'hidden_layers'` or `KeyError: 'dropout'`
 
 When ever hidden_layers is applied in the model, hidden_layers and dropout parameters need to be included in the params dictionary
+
+## AttributeError: 'History' object has no attribute 'keys'
+
+This happens when the input model has:
+
+    return model, out
+
+You fix this by using the right order for the objects:
+
+    return out, model
