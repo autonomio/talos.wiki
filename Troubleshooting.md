@@ -1,4 +1,4 @@
-## Getting the subprocess32 error when installing
+## Getting the `subprocess32 error` when installing
 
 This means that a dependency used by matplotlib called subprocess32 is not building, which is generally associated with python 2. The way to overcome this issue is by first installing an older version of matplotlib (this is ok):
 
@@ -40,7 +40,7 @@ The parameter for the first layer neuron value needs to be called 'first_neuron'
 
 When ever hidden_layers is applied in the model, hidden_layers and dropout parameters need to be included in the params dictionary
 
-## AttributeError: 'History' object has no attribute 'keys'
+## `AttributeError: 'History' object has no attribute 'keys'`
 
 This happens when the input model has:
 
