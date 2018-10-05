@@ -49,3 +49,7 @@ This happens when the input model has:
 You fix this by using the right order for the objects:
 
     return out, model
+
+## Kernel dies on Windows 
+
+This is most likely due to the fact that clear_tf_session is True by default. It needs to be False on windows.
