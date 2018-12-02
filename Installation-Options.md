@@ -1,3 +1,11 @@
+### Creating a python virtual environment
+
+`virtualenv -p python3 talos_env`
+
+### Creating a conda virtual environment
+
+`conda create --name talos_env`
+
 ### Install latest from PyPi
 
 `pip install talos`
