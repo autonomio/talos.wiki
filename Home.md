@@ -1,1 +1,1 @@
-Welcome to the talos wiki!
+[FAQ](https://github.com/autonomio/talos/wiki/FAQ)
