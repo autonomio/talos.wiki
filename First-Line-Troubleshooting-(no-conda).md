@@ -14,6 +14,12 @@ Install daily development version of Talos:
 
 `pip install git+https://github.com/autonomio/talos`
 
+Make sure you have the latest version: 
+
+`pip freeze | grep talos`
+
+Save the [minimal Talos example](https://gist.github.com/mikkokotila/4c0d6298ff0a22dc561fb387a1b4b0bb) in a file talos_minimal.py on your present working directory.
+
 Get inside a python console (no jupyter for now!):
 
 `python`
