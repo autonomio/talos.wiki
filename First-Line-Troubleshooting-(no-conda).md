@@ -18,12 +18,12 @@
 
 `pip freeze | grep talos`
 
-#### 6. Save the [minimal Talos example](https://gist.github.com/mikkokotila/4c0d6298ff0a22dc561fb387a1b4b0bb) in a file talos_minimal.py on your present working directory.
+#### 6. Save the [minimal Talos example](https://gist.github.com/mikkokotila/42c1429894ec69966fd374ab317cc6cb) in a file talos_minimal.py on your present working directory.
 
-#### 7. Get inside a python console (no jupyter for now!):
+#### 7. Run the test:
 
-`python`
+`python -c "import talos_test; talos_test.minimal();"`
 
-#### 8. Perform a test using the minimal example:
+***
 
-import talos as ta
+**NOTE: If you need to perform more elaborate testing, for example regarding outputs, you will have to get inside a python console. For first line troubleshooting, DO NOT use jupyter.**
