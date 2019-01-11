@@ -18,7 +18,7 @@
 
 `pip freeze | grep talos`
 
-#### 6. Save the [minimal Talos example](https://gist.github.com/mikkokotila/42c1429894ec69966fd374ab317cc6cb) in a file talos_minimal.py on your present working directory.
+#### 6. Save the [minimal Talos test](https://gist.github.com/mikkokotila/42c1429894ec69966fd374ab317cc6cb) in a file talos_minimal.py on your present working directory.
 
 #### 7. Run the test:
 
