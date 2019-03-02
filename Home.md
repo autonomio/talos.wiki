@@ -20,3 +20,5 @@
 
 [Pending documentation updates](https://github.com/autonomio/talos/wiki/Pending-User-Documentation-Updates)
 
+[Branch management](https://github.com/autonomio/talos/wiki/Branch-Management)
+
