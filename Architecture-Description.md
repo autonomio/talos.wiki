@@ -16,7 +16,7 @@ Inside the `/talos` folder there are several other folders.
   * **/templates** || _datasets, models, params, and pipelines_
   * ****/utils**** || _everything else_
 
-### procedural flow
+### Procedural Flow (minimal case)
 
 Once user starts an experiment with minimal settings `talos.Scan(x, y, params, model)` the following takes place: 
 
@@ -28,7 +28,9 @@ The most notable of these procedures is invoking `/parameters/ParamSpace.py` whi
 - remove permutations from the index
 - yield `False` when no permutation remain in the index
 
-Upon completion, `/scan/scan_prepare.py` yields back to `/scan/scan_run.py`. Each iteration in the program is handled in `/scan/scan_round.py` which is invoked in a loop from `/scan/scan_run.py`. This continues as long as `/scan/scan_round.py` yields permutations.
+Upon completion, `/scan/scan_prepare.py` yields back to `/scan/scan_run.py`. Each iteration in the program is handled in `/scan/scan_round.py` which is invoked in a loop from `/scan/scan_run.py`. This continues as long as `self.param_object` yields permutations. 
+
+Once `self.param_object` no longer yields permutations, `/scan/scan_run.py` invokes final logging, which is handled by `/scan/scan_finish.py`
 
 
 
