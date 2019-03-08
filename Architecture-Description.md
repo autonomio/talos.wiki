@@ -26,7 +26,7 @@ The most notable of these procedures is invoking `/parameters/ParamSpace.py` whi
 
 - yield the next permutation
 - remove permutations from the index
-- yield False when no permutation remain in the index
+- yield `False` when no permutation remain in the index
 
 Upon completion, `/scan/scan_prepare.py` yields back to `/scan/scan_run.py`. Each iteration in the program is handled in `/scan/scan_round.py` which is invoked in a loop from `/scan/scan_run.py`. This continues as long as `/scan/scan_round.py` yields permutations.
 
