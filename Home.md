@@ -22,3 +22,4 @@
 
 [Branch management](https://github.com/autonomio/talos/wiki/Branch-Management)
 
+[Setting up local test environment](https://github.com/autonomio/talos/wiki/Setting-Up-Local-Testing-Environments)
