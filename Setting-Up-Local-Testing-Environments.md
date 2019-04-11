@@ -1,3 +1,9 @@
+**TIME REQUIRED:** 15 minutes
+
+**SKILL LEVEL:** all skill levels
+
+***
+
 Before pushing anything to the Talos repo, make sure that all tests pass on different python versions. If you are on conda, first create the environments.
 
 NOTE: We're also testing for python3.7 even though Travis does not support it yet but Talos does.
