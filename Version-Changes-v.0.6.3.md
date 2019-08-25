@@ -34,10 +34,10 @@ This version change focuses on fixing issues that were introduced in the new maj
 
 ## What's new 
 
-- Multi-output models are not fully supported [#154](/autonomio/talos/issues/154)
+- Multi-output models are now fully supported [#154](/autonomio/talos/issues/154)
 - Reporting() now also accepts Analyze() as its command
-- Reporting() no longer has 'val_acc' as default value in any of the properties
-- early_stopper() now has 'lazy' mode with slight tweaks to other modes
+- Reporting() no longer has `val_acc` as default value in any of the properties
+- early_stopper() now has `lazy` mode with slight tweaks to other modes
 - early_stopper() no longer expects epochs value for custom settings
 - There is now a new sub-module `autom8` inside which several AutoML features live
 - `AutoParams` automatically generates a parameter dictionary and streamlines its manipulation before experiment
@@ -63,7 +63,7 @@ This version change focuses on fixing issues that were introduced in the new maj
 - Related with [#343](/autonomio/talos/issues/343) it's now possible to avoid saving model weights in `scan_object`, which might be desirable for very long runs with very large networks, due to the memory cost of keeping the weights throughout the experiment.
 - `max_param_values` is now optional in `AutoScan` and instead created the issue to handle the underlying problem properly [#367](/autonomio/talos/issues/367)
 - Added experimental support for Torch
-- Added a couple of initializers to AutoParams
+- Added some missing kernel initializers to AutoParams
 
 ## What's fixed
 
