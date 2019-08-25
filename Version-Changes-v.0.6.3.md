@@ -1,6 +1,15 @@
 ## Overview 
 
+**DATE : ** 25 of August, 2019
+
 This version change focuses on fixing issues that were introduced in the new major version release `0.6`. The aim have been to get the new LTS onto pypi so everyone can start benefiting from the new powerful features. 
+
+## Summary
+
+- Experimental Torch support is added
+-
+
+
 
 ## Housekeeping
 
